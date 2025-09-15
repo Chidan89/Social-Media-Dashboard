@@ -1,0 +1,21 @@
+.row-1 {
+    background-color: rgb(38, 38, 78);
+}
+
+.col {
+    width: 250px;
+    height: 250px;
+}
+
+.overview {
+    text-align: left;
+    margin-left: 100px;
+    padding: 20px;
+}
+
+.colon {
+    background-color: rgb(38, 38, 78);
+    color: white;
+    width: 250px;
+    height: 150px;
+}
